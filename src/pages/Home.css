@@ -1,0 +1,90 @@
+/* Container for the whole page */
+.home-page {
+  background-color: #1a1a1a;
+  color: white;
+  font-family: 'Arial', sans-serif;
+}
+
+/* The 100vh Hero Section */
+.hero-section {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background-color: #20232a;
+}
+
+/* Wrapper that holds all the text elements */
+.name-wrapper {
+  position: relative;
+  cursor: pointer; /* Indicates it's interactive */
+  display: inline-block;
+}
+
+/* The Bold "RAJ" Text */
+.main-name {
+  font-size: 10rem; /* Very large text */
+  font-weight: 900; /* Extra bold */
+  margin: 0;
+  line-height: 1;
+  letter-spacing: -2px;
+  color: #fff;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+  user-select: none; /* Prevents highlighting */
+}
+
+.name-wrapper:hover .main-name {
+  color: #e0e0e0; /* Slight dim effect on hover optional */
+}
+
+/* Common style for "I'm" and "Choudhari" */
+.cursive-text {
+  position: absolute;
+  font-family: 'Brush Script MT', 'cursive', sans-serif; /* Cursive font */
+  font-size: 3rem;
+  color: #61dafb; /* React Blue, or choose your accent color */
+  white-space: nowrap;
+  pointer-events: none; /* Lets mouse events pass through to RAJ */
+}
+
+/* Position "I'm" Top Left */
+.prefix {
+  top: -10px;
+  left: -40px;
+  transform: rotate(-10deg); /* Slight tilt for style */
+}
+
+/* Position "Choudhari" Bottom Right */
+.suffix {
+  bottom: 0px;
+  right: -80px;
+  transform: rotate(-5deg);
+}
+
+/* Placeholder for the section below */
+.content-section {
+  height: 100vh;
+  padding: 50px;
+  background-color: #282c34;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .main-name {
+    font-size: 6rem;
+  }
+  .cursive-text {
+    font-size: 2rem;
+  }
+  .prefix {
+    left: -10px;
+    top: -30px;
+  }
+  .suffix {
+    right: -10px;
+    bottom: -30px;
+  }
+}
